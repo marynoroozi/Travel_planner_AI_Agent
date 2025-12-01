@@ -1,0 +1,12 @@
+google-generativeai>=0.4.0
+python-dotenv>=1.0.1
+requests>=2.31.0
+
+# ADK / agents
+vertexai>=1.48.0
+google-cloud-aiplatform>=1.56.0
+
+# For deployment on GCP Cloud Run 
+fastapi>=0.110.0
+uvicorn>=0.30.0
+
