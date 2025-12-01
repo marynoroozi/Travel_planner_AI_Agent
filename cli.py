@@ -19,17 +19,13 @@ warnings.filterwarnings(
     module=r"google\.adk\..*"
 )
 
-# Optional: suppress only function_call concatenation warnings
+# Suppress only function_call concatenation warnings
 warnings.filterwarnings(
     "ignore",
     message=r".*non-text parts in the response.*"
 )
 
-# Task 1: Import Libraries
-
-
-
-# Task 9: Connect CLI with Root Agent
+#Connect CLI with Root Agent
 async def run_cli():
     artifact_service = InMemoryArtifactService()
     session_service = InMemorySessionService()

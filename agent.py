@@ -10,7 +10,7 @@ from google.genai import types #Provides content types and safety settings for g
 import os
 import json
 from datetime import datetime
-from memory_utils import set_user_preference, get_user_preferences, save_memory, load_memory, save_trip_draft, load_trip_draft
+from memory_utils import (set_user_preference, get_user_preferences, save_memory, load_memory, save_trip_draft, load_trip_draft,)
 
 
 # Logging for Observability
@@ -213,7 +213,7 @@ hotel_agent = Agent(
 
 
 
-# Task 8: Add Example Tool for Demonstrations
+# Add Example Tool for Demonstrations
 example_tool = ExampleTool([
     {
         "input": {
@@ -379,7 +379,7 @@ example_tool = ExampleTool([
 ])
 
 
-# Task 6: Register the Weather Agent as a Remote Agent
+# Register the Weather Agent as a Remote Agent
 # --- Remote Agents ---
 weather_agent = RemoteA2aAgent(
     name="weather_agent",
@@ -391,9 +391,6 @@ weather_agent = RemoteA2aAgent(
 
 
 
-
-
-# Task 7: Create the Root Agent
 # --- Root Agent ---
 root_agent = Agent(
     model="gemini-2.0-flash",
